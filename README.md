@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 03-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -11,17 +11,25 @@
 ### ●	 System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
+### 1.Measure the object: Record all dimensions and geometric features of the reference object with a vernier caliper, measuring tape, or other available measuring tools.
+
+### 2.Create the 3D model: Build the part in Autodesk Fusion 360 using your recorded measurements.
+
+### 3.Export as STL: Save the project and export the 3D model in .stl format.
+
+### 4.Inspect printer wiring: Verify that all electrical cables and connections on the 3D printer are secure.
+
+### 5.Install and open slicer software: Install slicing software such as ideaMaker or UltiMaker Cura. In ideaMaker, launch the program and use Open to load your .stl model.
+
+### 6.Adjust view and pick an extruder: Use the Pan tool to frame the workspace and choose the left or right extruder for the print.
+
+### 7.Position and orient the model: Use Move to place the part on the build plate, then use Rotate to orient it for clean printing and minimal material waste.
+
+### 8.Scale and choose a print profile: Use Scale to size the model within the build plate limits, open the print settings, and select the Standard print profile.
+
+### 9.Slice and export G-code: Click Slice to generate toolpaths once all settings are complete, then export the file as .gcode.
+
+### 10.Run the print: Follow the remaining printer instructions to start printing from the generated G-code file.
   ###   ●	Switch on the 3d printer.
   ###   ●	Place your Pen drive in USB.
   ###   ●	Clean your surface bed plate.
@@ -31,12 +39,14 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1085" height="992" alt="image" src="https://github.com/user-attachments/assets/113c6ef7-50bf-415d-9ba6-278e0bb7b510" />
 
 ### Output:
+<img width="1215" height="880" alt="WhatsApp Image 2026-12-03 at 1 39 09 PM" src="https://github.com/user-attachments/assets/a72afa3f-fa9a-4ef6-9f2d-e0d0ed966d17" />
 
 
-### Name:
-### Register Number:
+### Name: Kishore Kumar P
+### Register Number: 26002452
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
